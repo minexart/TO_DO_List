@@ -41,8 +41,15 @@ int main() {
             int num;
             cout << "Enter task number to delete: ";
             cin >> num;
-            tasks.erase(tasks.begin() + (num - 1));
+
+        if (num >= 1 && num <= tasks.size()) {
+        cout << "Deleted task: " << tasks[num - 1] << endl;
+        tasks.erase(tasks.begin() + (num - 1));
+        cout << "Task deleted successfully \n";
+        } else {
+        cout << "Invalid task number \n";
         }
+}
         
         
     }while(choice !=4);
